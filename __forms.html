@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Заявка на билеты — Московский Театр Новожиловых</title>
+  </head>
+  <body>
+    <form
+      name="ticket-request"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="ticket-request" />
+      <input type="hidden" name="subject" value="Новая заявка с сайта Театра Новожиловых" />
+      <input name="bot-field" />
+      <input name="requestType" type="text" />
+      <input name="showTitle" type="text" />
+      <input name="city" type="text" />
+      <input name="preferredDate" type="text" />
+      <input name="ticketsCount" type="text" />
+      <input name="kidsUnder3" type="text" />
+      <input name="customerName" type="text" />
+      <input name="customerPhone" type="text" />
+      <textarea name="comment"></textarea>
+    </form>
+  </body>
+</html>

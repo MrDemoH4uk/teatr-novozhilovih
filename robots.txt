@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teatr-novozhilovih.ru/sitemap.xml
