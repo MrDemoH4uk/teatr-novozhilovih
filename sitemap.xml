@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://teatr-novozhilovih.ru/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://teatr-novozhilovih.ru/media/stage/seryi-volk-stage.webp</image:loc>
+      <image:title>Илья Муромец и Серый волк — Московский Театр Новожиловых</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://teatr-novozhilovih.ru/media/stage/kp-castle-poodle.webp</image:loc>
+      <image:title>Кошачий патруль — Московский Театр Новожиловых</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://teatr-novozhilovih.ru/media/stage/hero-domovenok.webp</image:loc>
+      <image:title>Домовёнок — Московский Театр Новожиловых</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://teatr-novozhilovih.ru/media/posters/volshebnyi-budilnik-banner.webp</image:loc>
+      <image:title>Волшебный будильник — Московский Театр Новожиловых</image:title>
+    </image:image>
   </url>
 </urlset>
